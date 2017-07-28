@@ -1,5 +1,6 @@
 Welcome to the quickerxpath wiki!
 ---
+---
 http://www.quikr.com
 
 html/body/header/div[3]/div/div/div[3]/button
@@ -61,3 +62,14 @@ Radio button :
 .//*[@id='Brand_name_selected']
 
 //input[@type='radio' and @value='Honda']
+
+----
+
+.//*[@id='Brand_name_selected' and @lblname='Brand Name']
+
+
+.//*[@id='Year_selected' and @lblname='Year of Registration']
+
+//input[@type='radio' and @value='2013']
+
+-----
