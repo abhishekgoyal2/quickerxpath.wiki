@@ -10,4 +10,6 @@ Copy repository url and Enter in Destination Git repository URL>Enter user name 
 Go to Advanced and in Push Notification select master >Add Spec>
 Select Check box >Click Finish
 
-Remote >Create OrginConfig Push>
+Remote >Create OrginConfig Push>Change and copy url of git Repository>finish Button>save and Push>Enter user name>pwd
+
+Done with Repository creation.
